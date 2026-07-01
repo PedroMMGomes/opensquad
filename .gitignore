@@ -1,0 +1,14 @@
+# OpenSquad / Node
+node_modules/
+.env
+*.log
+
+# Saídas geradas pelos squads (descomente se não quiser versionar artefatos)
+# squads/*/output/
+
+# Sessões de browser e perfis locais
+_opensquad/_browser_profile/
+
+docs/
+.superpowers/
+temp/
